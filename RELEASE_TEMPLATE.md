@@ -31,6 +31,11 @@
     o instalador, com o mesmo texto destas notas (sem a seção "Como
     instalar / atualizar").
 
+  TIPOS DE INSTALAÇÃO (desde a 3.0.0):
+  - A atualização por dentro do programa repete a escolha Padrão ou
+    Personalizada da última instalação. No portátil, segue as caixas
+    das Preferências (parâmetro /PARTES).
+
   Escreva sem asteriscos e sem marcação: as notas são lidas por leitor
   de tela.
 -->

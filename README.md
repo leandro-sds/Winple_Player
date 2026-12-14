@@ -17,7 +17,12 @@ de tela.
   de áudio e legenda (F2 e F3), tela cheia (F11) e o som passando pelo
   equalizador e pelos plugins VST
 - **Biblioteca** — suas músicas por artista, álbum, gênero e ano, com
-  busca (Ctrl+M)
+  pesquisa (Ctrl+M)
+- **Pesquisa em todas as listas** — episódios, podcasts, rádios,
+  lista de reprodução e biblioteca: digite uma ou mais palavras, em
+  qualquer ordem (Alt+P)
+- **Gravação** — grava em MP3 o que está tocando, de rádio a vídeo,
+  com tempo escolhido ou sem limite, de 64 a 320 kbps (Ctrl+G)
 - **Arquivos compactados** — abre ZIP, RAR, 7z e TAR e toca o que está
   dentro, sem deixar nada acumulado no computador (Ctrl+Alt+L)
 - **Toca rádios da internet** — Icecast, Shoutcast e HLS, sem cortes
@@ -40,7 +45,8 @@ de tela.
   do teclado controlam o Winple, mesmo minimizado
 - **Fila** — enfileire arquivos e pastas sem interromper o que toca
   (E, Shift+E, ou "Enfileirar no Winple Player" no Explorer)
-- **Modo portátil** — leve o programa e seus dados num pendrive
+- **Modo portátil** — leve o programa e seus dados num pendrive,
+  inclusive os episódios baixados e as gravações
 - **Backup completo** — exporte e importe todas as configurações num
   arquivo, para recuperar tudo rápido ao trocar de computador
 - **Retoma de onde parou** — volta com a última playlist pronta pra
@@ -50,6 +56,8 @@ de tela.
   na cópia portátil
 - **Diagnóstico** — confere os próprios arquivos e grava um registro
   para enviar ao suporte quando algo der errado
+- **Manual no próprio programa** — Ajuda, Manual do Winple Player abre
+  o manual completo no navegador, mesmo sem internet
 - **Listas de reprodução** — abre e salva `.m3u`, `.m3u8` e `.pls`
 - **Capa do álbum** — extraída automaticamente do arquivo
 - **Nome da música ao vivo** — nas rádios que enviam essa informação
@@ -93,6 +101,8 @@ Este é o ponto central do projeto, não um detalhe:
 | **Ctrl+F** | Rádios favoritas |
 | **Ctrl+Shift+P** | Meus podcasts |
 | **T** / **Shift+T** | Tempo da faixa / o que está tocando |
+| **Ctrl+G** / **Ctrl+Shift+G** | Gravar ou parar / abrir pasta de gravações |
+| **Alt+P** | Ir para o campo Pesquisar, nas listas |
 | **Ctrl+T** | Pular para um tempo |
 | **I** / **Ctrl+I** | Informações / copiar artista e música |
 | **F11** / **F2** / **F3** | Vídeo: tela cheia / áudio / legenda |
@@ -101,14 +111,19 @@ Este é o ponto central do projeto, não um detalhe:
 | **Ponto/Vírgula** | Velocidade ou tom (escolha em Preferências) |
 
 O **[manual completo](MANUAL.md)** tem a lista inteira e explica cada
-recurso em detalhe.
+recurso em detalhe. Ele também vem dentro do programa, em **Ajuda →
+Manual do Winple Player**.
 
 ---
 
 ## Instalação
 
 1. Baixe o instalador na página de **[Releases](../../releases/latest)**.
-2. Execute e siga o assistente.
+2. Execute e siga o assistente. Na tela de componentes, a instalação
+   **Padrão** instala tudo e substitui o que já existe; a
+   **Personalizada** deixa marcar só o que você quer instalar
+   (soundfont, plugins, parte de vídeos e 7-Zip). As atualizações por
+   dentro do programa seguem a escolha feita.
 3. Requisitos: **Windows 10 ou 11, 64 bits**. Nenhum outro programa ou
    codec precisa ser instalado.
 
@@ -162,9 +177,20 @@ não acompanham o programa — cada um tem sua própria licença.
 **Arquivos MIDI**: BASSMIDI, com o soundfont GeneralUser GS, de
 S. Christian Collins.
 
+**Gravação**: BASSenc e BASSenc_MP3, da un4seen developments, com o
+codificador MP3 LAME.
+
 **Vídeos**: [libVLC](https://www.videolan.org), do projeto VideoLAN,
 sob a licença LGPL.
 
 **Arquivos compactados**: [7-Zip](https://www.7-zip.org), de Igor
 Pavlov, sob a licença GNU LGPL; o código de descompactação de RAR segue
 a restrição da licença unRAR.
+
+---
+
+## Colabore
+
+O Winple Player é gratuito. Se ele tem sido útil para você e quiser
+ajudar o projeto a continuar, veja como colaborar em
+**[leandross.com.br/colabore](https://leandross.com.br/colabore/)**.

@@ -1,11 +1,11 @@
 # Winple Player — Manual do usuário
 
-**Versão 2.0.5**
+**Versão 3.0.0**
 
 Um player de áudio e vídeo feito para ser usado inteiro pelo teclado,
 com foco em acessibilidade. Toca suas músicas, vídeos, rádios da
-internet e podcasts, organiza sua coleção numa biblioteca, abre
-arquivos compactados, e tem equalizador, normalizador, controle de
+internet e podcasts, grava o que está tocando em MP3, organiza sua
+coleção numa biblioteca, abre arquivos compactados, e tem equalizador, normalizador, controle de
 velocidade/tom e suporte a plugins VST.
 
 ---
@@ -81,6 +81,8 @@ que você está usando.
 | **End** | Vai para o fim da faixa atual |
 | **I** ou **Alt+3** | Mostra as informações do que está tocando numa caixa de texto |
 | **Ctrl+I** | Copia o artista e a música que estão tocando. Duas vezes rápido copia todas as informações |
+| **Ctrl+G** | Começa a gravar o que está tocando, em MP3. Gravando, para a gravação (veja "Gravação") |
+| **Ctrl+Shift+G** | Abre a pasta das gravações |
 
 Os atalhos de tempo ficam todos na letra T: **T** fala o tempo,
 **Shift+T** fala o que está tocando e **Ctrl+T** pula para um tempo.
@@ -208,6 +210,11 @@ Na lista de favoritas, você pode:
 - **Enter** — toca a rádio selecionada
 - **Delete** — remove da lista
 - **Ctrl+Seta para cima / para baixo** — muda a rádio de posição
+  (com a pesquisa vazia)
+- **Ctrl+C** ou botão **Copiar endereço da rádio** — copia o endereço
+  da rádio, para colar em outro programa ou mandar a alguém
+- **Alt+P** — vai para o campo **Pesquisar** (veja "Pesquisar nas
+  listas")
 - Botão **Renomear** — dá um nome mais fácil de achar
 
 **Trocando de rádio como num radinho:** depois de tocar uma favorita,
@@ -270,13 +277,14 @@ Na tela **Meus podcasts**:
   primeiro** ou
   **Atualizados há mais tempo primeiro**. A escolha fica guardada.
 - **Ctrl+Seta para cima / para baixo** — muda o podcast de posição
-  (na ordem "Minha ordem")
-- **Ctrl+C** ou botão **Copiar endereço do feed** (**Alt+C**) —
-  copia o **endereço do feed** (para colar em outro programa de
-  podcast)
-- **Ctrl+Shift+C** ou botão **Copiar página do podcast** (**Alt+P**)
-  — copia a **página do podcast** (para mandar a alguém). Se o podcast
-  não informar uma página, copia o feed
+  (na ordem "Minha ordem", com a pesquisa vazia)
+- **Ctrl+C** ou botão **Copiar endereço do feed** — copia o
+  **endereço do feed** (para colar em outro programa de podcast)
+- **Ctrl+Shift+C** ou botão **Copiar página do podcast** — copia a
+  **página do podcast** (para mandar a alguém). Se o podcast não
+  informar uma página, copia o feed
+- **Alt+P** — vai para o campo **Pesquisar**, para achar um podcast
+  pelo nome
 
 O programa **não** procura episódios novos sozinho, em segundo plano:
 ele só busca quando você abre um podcast (Enter) ou pede para
@@ -293,11 +301,13 @@ linha traz o título, a data, a duração e a situação do episódio:
 - **Alt+M** — marca como ouvido / não ouvido
 - **Ctrl+D** — o leitor de tela lê a descrição do episódio ali mesmo,
   sem abrir janela (Alt+D abre a descrição numa caixa de texto)
-- **Ctrl+C** ou botão **Copiar link do episódio** (**Alt+C**) —
-  copia o **link do episódio** (a página dele, para mandar a alguém).
-  Se o episódio não tiver página própria, copia o link do áudio
-- **Ctrl+Shift+C** ou botão **Copiar link do áudio** (**Alt+L**) —
-  copia o **link direto do arquivo de áudio**
+- **Ctrl+C** ou botão **Copiar link do episódio** — copia o **link
+  do episódio** (a página dele, para mandar a alguém). Se o episódio
+  não tiver página própria, copia o link do áudio
+- **Ctrl+Shift+C** ou botão **Copiar link do áudio** — copia o **link
+  direto do arquivo de áudio**
+- **Alt+P** — vai para o campo **Pesquisar**, para achar episódios
+  pelo título
 - **Alt+B** — o botão muda de nome conforme o episódio selecionado:
   **Baixar**; **Cancelar download**, enquanto baixa; **Tirar da fila
   de downloads**, se estiver esperando; e **Remover download**, depois
@@ -308,15 +318,17 @@ linha traz o título, a data, a duração e a situação do episódio:
 **Marcando vários episódios:**
 - **Espaço** — marca e desmarca o episódio. O leitor de tela fala
   "Marcado" no começo de cada um que estiver marcado
-- **Ctrl+A** — marca todos; **Ctrl+Shift+A** — desmarca todos
+- **Ctrl+A** — marca todos; **Ctrl+Shift+A** — desmarca todos. Com
+  a pesquisa ativa, **Ctrl+A** marca só os episódios encontrados: dá
+  para pesquisar "Natal", marcar todos e baixar de uma vez
 - Com episódios marcados, o botão **Baixar** (**Alt+B**) passa a se
   chamar, por exemplo, **Baixar 5 marcados**, e coloca todos na fila
   de uma vez. Os que já estão baixados ou na fila são pulados, e o
   programa fala um resumo
 - Com episódios marcados, **Ctrl+C** e o botão **Copiar links dos
-  marcados** (**Alt+C**) copiam os links de todos eles, um por linha.
-  **Ctrl+Shift+C** e **Copiar links do áudio dos marcados**
-  (**Alt+L**) copiam os links diretos dos arquivos de áudio
+  marcados** copiam os links de todos eles, um por linha.
+  **Ctrl+Shift+C** e **Copiar links do áudio dos marcados** copiam os
+  links diretos dos arquivos de áudio
 
 Marcar não atrapalha o Enter: ele continua tocando o episódio
 selecionado.
@@ -347,7 +359,8 @@ Na lista, cada episódio mostra se está **baixado**, **baixando** ou
 termina. Quando um download falha por instabilidade do servidor, o
 programa tenta de novo sozinho, até 3 vezes, e avisa a cada tentativa;
 um download cortado no meio também é percebido e baixado de novo. Os
-arquivos ficam na pasta Música, em:
+arquivos ficam na pasta Música (no Winple portátil, na pasta do
+próprio programa), em:
 
 ```
 Música\Winple Player\Podcasts\Nome do podcast\
@@ -397,9 +410,8 @@ lá precisa cadastrar os podcasts pelo endereço RSS.
 
 Na lista (J):
 - **Enter** — toca o item selecionado
-- **Alt+B** — vai para o campo de busca: digitar parte do nome vai
-  filtrando a lista (sem diferença entre maiúsculas, minúsculas e
-  acentos)
+- **Alt+P** — vai para o campo **Pesquisar** (veja "Pesquisar nas
+  listas")
 - **Shift+Enter** — põe a música na **fila a seguir**: ela toca logo
   depois da atual. Várias músicas postas assim tocam na ordem em que
   foram pedidas
@@ -433,7 +445,7 @@ Dentro da biblioteca:
 - **Shift+Enter** — põe na fila a seguir
 - **Alt+E** — enfileira no fim da lista
 - **Alt+I** — informações da música
-- **Alt+B** — busca em tudo
+- **Alt+P** — pesquisa em tudo
 - **Alt+V** — "Ver por": Artistas, Álbuns, Gêneros, Anos, Todas as
   músicas ou Adicionadas recentemente
 - A primeira letra pula para os itens da lista, como no J
@@ -441,9 +453,42 @@ Dentro da biblioteca:
 Tocando algo pela biblioteca, **Esc** na janela principal reabre a
 biblioteca onde você estava, sem parar a música.
 
+Também na tela da biblioteca, o botão **Pastas da biblioteca**
+escolhe as pastas, como no menu.
+
 Um álbum separado em subpastas, como CD1 e CD2, aparece como dois
 álbuns. Os vídeos ficam fora da biblioteca, que é só de músicas.
 Remover uma pasta da biblioteca não apaga nenhum arquivo do computador.
+
+### Pesquisar nas listas
+
+Todas as listas têm um campo **Pesquisar**, logo acima delas: a lista
+de reprodução (J), a biblioteca, as rádios favoritas, "Meus podcasts" e
+a lista de episódios. **Alt+P** vai para o campo em qualquer uma delas,
+e da lista um **Shift+Tab** também chega lá.
+
+- Conforme você digita, a lista mostra só o que tem aquelas palavras
+  no nome, e o programa fala quantos encontrou.
+- Cada palavra é procurada separadamente, em qualquer ordem, sem
+  diferença entre maiúsculas, minúsculas e acentos: digitando "natal
+  especial", aparece "Especial de Natal".
+- **Enter** ou **seta para baixo** no campo voltam para a lista, já
+  filtrada. Ali tudo funciona como sempre.
+- Apagando o texto, a lista inteira volta, e a seleção fica no item em
+  que você estava.
+- Com a pesquisa ativa, mudar a posição de uma rádio ou de um podcast
+  fica bloqueado; é só limpar a pesquisa.
+
+### Copiar nas listas
+
+Copiar é igual em todas as listas:
+- **Ctrl+C** copia o link principal: o feed do podcast, a página do
+  episódio ou o endereço da rádio.
+- **Ctrl+Shift+C** copia o outro link: a página do podcast ou o link
+  do áudio do episódio.
+
+Os botões de copiar continuam na tela, para quem prefere chegar a eles
+com Tab; o atalho aparece no nome de cada botão.
 
 ### Vídeos
 
@@ -463,7 +508,12 @@ imagem sozinho, sem nenhum ajuste.
 
 Com a opção **Preferir áudio em português nos vídeos** ligada (no menu
 Vídeo ou nas Preferências), um vídeo dublado já começa no áudio em
-português.
+português. O Winple reconhece a faixa portuguesa pelo idioma que o
+arquivo guarda nela ou pelo nome dela (Português, Brasil, BR, Dublado,
+Dub e outras formas). Quando nenhuma faixa diz que é em português, mas
+outra diz que é em inglês (ou em outro idioma), ele escolhe a que sobra.
+Se a escolha não for a certa, é só trocar com **F2**: a escolha
+automática não passa por cima da sua.
 
 ### Arquivos MIDI
 
@@ -492,6 +542,49 @@ aparece a música do momento, quando a rádio informa.
   deu play no Winple, os botões passam a ser do Winple.
 - O recurso pode ser desligado nas Preferências, na opção "Responder
   aos botões de mídia".
+
+### Gravação
+
+| Tecla | O que faz |
+|---|---|
+| **Ctrl+G** | Começa a gravar. Gravando, para a gravação |
+| **Ctrl+Shift+G** | Abre a pasta das gravações |
+
+O Winple grava o que está tocando, em MP3: rádio, música, podcast,
+vídeo ou MIDI. Também fica no menu **Reprodução → Gravar**.
+
+1. **Ctrl+G** abre a janela do tempo de gravação: **Sem limite**, um
+   tempo pronto, de meia em meia hora até 6 horas, ou **Outro tempo**,
+   que mostra um campo para digitar os minutos.
+2. **Enter** começa, e o programa fala "Gravação iniciada".
+3. **Ctrl+G** de novo para a gravação a qualquer momento, e o programa
+   fala quanto tempo gravou. Com tempo escolhido, a gravação para
+   sozinha no fim.
+
+Como a gravação funciona:
+- Sai com o equalizador e os efeitos, como você ouve, mas não depende
+  do volume: abaixar ou tirar o som do Winple não atrapalha, e a voz do
+  leitor de tela não entra.
+- Se a faixa mudar (próxima música, outra rádio), a gravação continua
+  no mesmo arquivo. Pausado, nada é gravado.
+- O nome do arquivo leva a data, a hora e o nome da rádio (sem a
+  música do momento), e a qualidade entre parênteses, por exemplo
+  `2026-12-01 08h25 - Maior Amor (320).mp3`. Gravando música, episódio
+  ou vídeo, vai o nome do que estava tocando.
+- Fechar o Winple durante a gravação salva o arquivo direitinho.
+
+Nas **Preferências**, na seção **Gravação**, dá para escolher:
+- **Pasta das gravações** — a pasta padrão (`Música\Winple
+  Player\Gravações`, ou a pasta Gravações dentro do Winple portátil) ou
+  outra pasta. Se a pasta escolhida não estiver disponível, como um
+  pendrive retirado, a gravação vai para a padrão, e o programa avisa.
+- **Qualidade da gravação** — 64, 80, 96, 128 (padrão), 160, 192, 256
+  ou 320 kbps. Sempre a 44,1 kHz.
+- **Gravar direto, sem perguntar o tempo** — marcada, o **Ctrl+G** já
+  começa a gravar, sem abrir a janela, e a gravação só para com
+  **Ctrl+G**.
+- **Colocar a qualidade no nome do arquivo** — ligada por padrão.
+  Desligada, o nome fica sem o "(320)" no fim.
 
 ### Equalizador, efeitos e normalizador
 
@@ -585,10 +678,14 @@ episódio de podcast, ele continua também do ponto exato onde parou.
 
 ## Modo portátil
 
-Em **Arquivo → Preferências**, dá para fazer o programa guardar
-favoritos e configurações na própria pasta dele, em vez do perfil do
-Windows — útil para levar num pendrive. A troca só vale a partir da
-próxima vez que abrir o programa.
+Em **Arquivo → Preferências**, dá para fazer o programa guardar tudo
+na própria pasta dele, em vez do perfil do Windows — útil para levar
+num pendrive. Com o modo portátil, ficam na pasta do Winple as
+configurações, rádios, podcasts, biblioteca e registro de diagnóstico,
+e também os episódios baixados (pasta `Podcasts`) e as gravações (pasta
+`Gravações`). Quem tira o pendrive leva junto tudo o que baixou e
+gravou, e nada fica no computador onde o Winple foi usado. A troca só
+vale a partir da próxima vez que abrir o programa.
 
 ---
 
@@ -634,6 +731,16 @@ coisa. Respondendo **"Sim, baixar e instalar"**:
 Se o download falhar por algum motivo, o programa oferece abrir o
 navegador, como antigamente.
 
+Se o Winple demorar a fechar, ou se uma cópia dele tiver ficado aberta
+escondida, o instalador espera alguns segundos e, se preciso, fecha o
+programa sozinho antes de instalar. A instalação grava um registro
+próprio, `instalar_log.txt`, na pasta do registro de diagnóstico, para
+o suporte entender qualquer falha.
+
+Se mesmo assim a atualização não for concluída, o Winple percebe na
+próxima vez que abrir: avisa que continua na versão antiga e oferece
+abrir o navegador para baixar e instalar manualmente.
+
 O **Winple portátil** também se atualiza por dentro, na mesma pasta
 onde está, mantendo as configurações e sem a pergunta de permissão do
 Windows (ela só aparece se a pasta for protegida, como Arquivos de
@@ -642,6 +749,32 @@ Programas).
 Depois de cada atualização, as novidades da versão aparecem sozinhas,
 uma vez, quando o Winple abre. Para vê-las de novo, use **Shift+F1**.
 
+### Instalação Padrão ou Personalizada
+
+Ao instalar com o instalador, dá para escolher entre dois tipos:
+
+- **Padrão (recomendada):** instala tudo e substitui o que já existe na
+  pasta do programa: o soundfont dos arquivos MIDI, os plugins de áudio
+  que acompanham o Winple, a parte de vídeos e o 7-Zip (que abre
+  arquivos compactados RAR e 7z; sem ele, ZIP e TAR continuam abrindo).
+- **Personalizada:** mostra uma lista para marcar o que instalar, com
+  tudo desmarcado: marque só o que você deseja instalar. Uma
+  parte desmarcada não é instalada, nem substituída, nem apagada: o que
+  você já tem fica como está. Útil para quem trocou o soundfont ou mexeu
+  na pasta de plugins.
+
+A escolha fica guardada, e as atualizações por dentro do programa
+seguem a mesma escolha. Plugins e soundfonts que você mesmo acrescentou,
+com outros nomes, nunca são apagados.
+
+A **cópia portátil** não passa pela tela do instalador, então a escolha
+fica nas Preferências, na seção Geral, em quatro caixas que só aparecem
+no portátil: "Ao atualizar esta cópia portátil, substituir o soundfont
+dos arquivos MIDI", "... os plugins de áudio que acompanham o Winple",
+"... a parte de vídeos (VLC)" e "... o 7-Zip, que abre arquivos
+compactados RAR e 7z". Todas vêm marcadas, o que equivale ao
+tipo Padrão. Desmarcada, a parte não é mexida nas atualizações.
+
 ---
 
 ## Diagnóstico e suporte
@@ -649,12 +782,16 @@ uma vez, quando o Winple abre. Para vê-las de novo, use **Shift+F1**.
 Quando algo não funciona, o Winple tem duas ferramentas para ajudar o
 suporte a descobrir o motivo:
 
+- **Ajuda → Manual do Winple Player** — abre este manual no seu
+  navegador. Ele vem junto com o programa, então funciona mesmo sem
+  internet.
 - **Ajuda → Verificar arquivos do Winple** — confere se os arquivos de
   áudio e vídeo do programa estão todos no lugar e, se houver problema,
   copia um pequeno relatório para colar num e-mail ao suporte.
 - **Gravar registro de diagnóstico** (nas Preferências, desligado por
-  padrão) — ligado, o Winple registra o que acontece e qualquer erro
-  inesperado, no arquivo `registro_winple.txt`. Ele se abre por
+  padrão) — ligado, o Winple registra o que acontece (por exemplo, em
+  cada vídeo, as faixas de áudio, qual foi escolhida e por quê) e qualquer
+  erro inesperado, no arquivo `registro_winple.txt`. Ele se abre por
   **Ajuda → Abrir pasta do registro de diagnóstico**. Para usar: ligue
   a opção, repita o que deu problema e mande o arquivo ao suporte.
 
@@ -703,9 +840,13 @@ No menu **Arquivo → Preferências** (ou **Ctrl+P**), você pode ajustar:
   caixas Bluetooth e as teclas de mídia do teclado controlam o Winple
   (veja "Botões de mídia").
 - **Verificar atualizações ao abrir o programa** — ligado por padrão.
-- **Modo portátil** — guarda favoritos e configurações na própria
-  pasta do programa, em vez do perfil do Windows, pra levar num
-  pendrive. Precisa fechar e abrir o programa de novo pra valer.
+- **Ao atualizar esta cópia portátil, substituir o soundfont, os
+  plugins, a parte de vídeos e o 7-Zip** — quatro caixas que só aparecem no Winple
+  portátil, todas marcadas por padrão. Desmarcada, a parte não é mexida
+  nas atualizações (veja "Instalação Padrão ou Personalizada").
+- **Modo portátil** — guarda tudo na própria pasta do programa, em vez
+  do perfil do Windows, pra levar num pendrive (veja "Modo portátil").
+  Precisa fechar e abrir o programa de novo pra valer.
 - **Cruzamento entre faixas (crossfade)** — de 1 a 10 segundos, ou
   desligado. Uma faixa vai sumindo enquanto a próxima entra, sem
   aquele silêncio entre elas. Funciona ao avançar/retroceder
@@ -735,6 +876,8 @@ No menu **Arquivo → Preferências** (ou **Ctrl+P**), você pode ajustar:
 - **Preferir áudio em português nos vídeos** — ligado por padrão. Um
   vídeo dublado já começa no áudio em português (a mesma opção do menu
   Vídeo).
+- **Gravação** — a pasta das gravações, a qualidade e a opção de
+  gravar direto, sem perguntar o tempo (veja "Gravação").
 - **Escolher soundfonts para arquivos MIDI** — escolhe o conjunto de
   sons usado nos arquivos MIDI (veja "Arquivos MIDI").
 
@@ -748,6 +891,12 @@ e pastas), e o registro como aplicativo padrão, são feitos pelo
 **instalador** (duas opções na hora de instalar) — não é preciso (nem
 possível) fazer isso de dentro do programa. A cópia portátil não
 registra nada no Windows.
+
+**Desinstalando:** no fim, o desinstalador pergunta se você quer
+remover também as suas configurações (rádios favoritas, podcasts,
+biblioteca e preferências). A resposta padrão é **Não**: tudo fica
+guardado para quando você instalar de novo. Os episódios baixados e as
+gravações nunca são apagados pelo desinstalador.
 
 **"Enfileirar no Winple Player"** soma os arquivos ou a pasta ao fim da
 lista atual, sem interromper o que está tocando — o mesmo que o **E**
@@ -785,7 +934,8 @@ Opus e outros).
 
 ## Onde ficam seus dados
 
-Suas rádios favoritas, podcasts e configurações ficam em:
+Suas rádios favoritas, podcasts, configurações e o registro de
+diagnóstico ficam em:
 
 ```
 %APPDATA%\Winple Player\
@@ -793,7 +943,8 @@ Suas rádios favoritas, podcasts e configurações ficam em:
 ├── podcasts_WinplePlayer.json           (seus podcasts e episódios)
 ├── podcasts_estado_WinplePlayer.json    (onde cada episódio parou e quais foram ouvidos)
 ├── biblioteca_WinplePlayer.db           (a biblioteca de músicas)
-└── config.json                          (suas preferências)
+├── config.json                          (suas preferências)
+└── registro_winple.txt                  (o registro de diagnóstico, quando ligado)
 ```
 
 (Ou na própria pasta do programa, se o **modo portátil** estiver
@@ -801,12 +952,11 @@ ativado.)
 
 Você chega lá rápido pelo menu **Ajuda → Abrir pasta de dados**.
 
-O registro de diagnóstico, quando ligado, fica à parte, em
-`%LOCALAPPDATA%\Winple Player\registro_winple.txt` — o menu **Ajuda →
-Abrir pasta do registro de diagnóstico** leva até ele.
-
-Os episódios de podcast **baixados** ficam em outro lugar, na sua
-pasta Música: `Música\Winple Player\Podcasts\`.
+Os episódios de podcast **baixados** e as **gravações** ficam na sua
+pasta Música, onde quer que ela esteja (mesmo em outro disco):
+`Música\Winple Player\Podcasts\` e `Música\Winple Player\Gravações\`.
+No modo portátil, ficam nas pastas `Podcasts` e `Gravações`, dentro da
+pasta do programa.
 
 Esses arquivos **não são apagados** quando você atualiza o programa.
 
@@ -823,8 +973,17 @@ conectar, para conectar só a rádio onde você parou.
 
 **Uma música da minha pasta não tocou. O que houve?**
 O programa avisa o motivo na barra de status e pula para a próxima
-automaticamente, sem travar o resto da pasta. Costuma ser arquivo
+automaticamente, sem travar o resto da pasta. Se o aviso for "Arquivo
+não encontrado", o arquivo foi renomeado, movido ou apagado depois de
+entrar na lista, ou o nome veio errado numa lista .m3u feita por outro
+programa: abra a pasta de novo. Nos outros casos, costuma ser arquivo
 corrompido ou incompleto.
+
+**A rádio não conecta e o programa pede para verificar a internet.**
+Esse aviso aparece quando o computador não conseguiu achar o endereço
+da rádio, o que quase sempre é a internet fora do ar ou uma falha
+momentânea. O programa tenta de novo sozinho, algumas vezes, com
+intervalos cada vez maiores.
 
 **A tecla Espaço muda a velocidade ou o tom?**
 Não — Espaço (e C) só pausam e continuam a reprodução. Velocidade e
@@ -851,7 +1010,8 @@ parte de vídeos. O Winple avisa qual arquivo falta. Use **Ajuda →
 Verificar arquivos do Winple** para conferir, libere a pasta do Winple
 no antivírus e instale o programa de novo por cima (ou atualize): a
 instalação repõe a parte de vídeos inteira, sem mexer nas suas
-configurações.
+configurações. Se você usa a instalação Personalizada, deixe a parte de
+vídeos marcada nessa hora.
 
 **Abri um arquivo compactado e a lista não voltou na próxima vez.**
 É de propósito: os arquivos descompactados são apagados quando o
@@ -886,4 +1046,6 @@ Arquivos compactados: **7-Zip**, de Igor Pavlov (www.7-zip.org), sob a
 licença GNU LGPL; o código de descompactação de RAR segue a restrição
 da licença unRAR.
 
-Este programa é distribuído gratuitamente.
+Este programa é distribuído gratuitamente. Se ele tem sido útil para
+você, é possível colaborar com o projeto em **Ajuda → Colabore com o
+Winple Player**, ou direto na página https://leandross.com.br/colabore/.

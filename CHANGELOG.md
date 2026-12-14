@@ -5,6 +5,86 @@
 > nome próprio, que não depende mais das iniciais do autor. É o mesmo
 > programa, recomeçando a numeração de versões do zero sob o novo nome.
 
+## 3.0.0
+
+- Novo: Ajuda, Colabore com o Winple Player, que abre a página de
+  colaboração do projeto. O programa continua gratuito e não mostra
+  pedidos nem lembretes
+- Instalação Padrão ou Personalizada. A Padrão instala tudo e substitui
+  o que já existe, e passa a atualizar também os plugins que acompanham
+  o Winple. A Personalizada mostra a lista desmarcada para marcar o que
+  instalar: soundfont, plugins, parte de vídeos e 7-Zip; o que fica
+  desmarcado não é mexido. A escolha fica guardada e as atualizações
+  por dentro do programa a respeitam
+- Na cópia portátil, a mesma escolha fica nas Preferências, seção Geral,
+  em quatro caixas que só aparecem no portátil
+- Ctrl+Shift+F (favoritar a rádio que está tocando) preenche o nome
+  também para rádios abertas por listas .m3u e .pls, usando o nome da
+  lista, o nome enviado pelo servidor ou, sem nenhum, o endereço do
+  servidor. Se a rádio já é favorita, a janela avisa
+- Arquivo da lista que não existe mais (renomeado, movido, apagado ou
+  com o nome errado numa lista .m3u): o aviso agora é "Arquivo não
+  encontrado", e o programa pula para a próxima
+- Rádio sem internet: o aviso agora pede para verificar a conexão, em
+  vez de dizer que o tipo de arquivo não é suportado
+- Setas, Home, End, Ctrl+T e a barra de progresso no meio de um
+  crossfade agora agem na música que está entrando, e o T fala o tempo
+  dela
+
+## 2.0.9
+
+- Vídeos dublados: a faixa em português é reconhecida também pelo
+  idioma guardado no arquivo e por mais formas de escrever (BR, Dub,
+  dublagem). Se nenhuma faixa diz que é em português, mas outra diz
+  que é em inglês ou outro idioma, o Winple escolhe a que sobra. O F2
+  continua trocando a faixa, e a escolha automática não passa por cima
+- Com o registro de diagnóstico ligado, cada vídeo registra as faixas
+  de áudio e legendas, o idioma de cada uma, qual foi escolhida e por
+  quê, e também as trocas feitas pela pessoa
+
+## 2.0.8
+
+- Novo: Ajuda, Manual do Winple Player. Abre no navegador o manual
+  completo, que vem junto com o programa e funciona sem internet
+- Gravação: qualidades novas de 192, 256 e 320 kbps
+- Gravação de rádio: o arquivo leva só a data, a hora e o nome da
+  rádio. A qualidade vai no nome, entre parênteses, o que pode ser
+  desligado nas Preferências
+- Se uma atualização por dentro do programa não for concluída, o
+  Winple avisa na próxima vez que abrir e oferece baixar pelo navegador
+- No menu Ajuda, "Verificar arquivos do Winple" passou a usar a letra
+  F, que antes repetia o V de "Verificar atualizações"
+
+## 2.0.7
+
+- Correção: a gravação (Ctrl+G) da 2.0.6 não funcionava porque dois
+  arquivos necessários, bassenc.dll e bassenc_mp3.dll, ficaram de fora
+  do instalador. A 2.0.7 traz os dois
+
+## 2.0.6
+
+- Novo: gravação em MP3 do que está tocando (Ctrl+G), com tempo
+  escolhido numa lista ou sem limite. A gravação sai com o equalizador
+  e os efeitos, não depende do volume e não pega a voz do leitor de
+  tela. Ctrl+Shift+G abre a pasta de gravações. Nas Preferências,
+  seção Gravação, dá para escolher a pasta, a qualidade e gravar direto,
+  sem perguntar o tempo
+- Novo: campo Pesquisar em todas as listas (episódios, Meus podcasts,
+  rádios favoritas, lista de reprodução e biblioteca), com Alt+P. Cada
+  palavra é procurada separadamente, em qualquer ordem, sem diferença
+  de maiúsculas e acentos
+- Copiar igual em todas as listas: Ctrl+C copia o link principal e
+  Ctrl+Shift+C o outro. Nas rádios favoritas, copiar o endereço é novo
+- Teclas que mudaram: a pesquisa da lista de reprodução e da biblioteca
+  passou de Alt+B para Alt+P; os botões de copiar das telas de podcast
+  e o botão Pastas da biblioteca perderam a letra com Alt
+- No modo portátil, tudo fica na pasta do programa, inclusive episódios
+  baixados e gravações. Instalado, episódios e gravações ficam na pasta
+  Música, onde quer que ela esteja. O registro de diagnóstico passou a
+  ficar junto das configurações
+- O desinstalador pergunta se deve remover também as configurações; a
+  resposta padrão é Não
+
 ## 2.0.5
 
 - Botões de mídia: o Winple responde aos botões de fones de ouvido e
