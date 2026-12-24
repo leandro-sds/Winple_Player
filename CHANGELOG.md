@@ -5,6 +5,21 @@
 > nome próprio, que não depende mais das iniciais do autor. É o mesmo
 > programa, recomeçando a numeração de versões do zero sob o novo nome.
 
+## 3.0.1
+
+- Crossfade mais cheio: o volume das duas músicas segue uma curva que
+  mantém o som cheio durante todo o cruzamento, sem afundar no meio
+- Com o crossfade desligado, a troca com B, Z e afins é mais rápida:
+  a anterior some num fade curto e a nova entra no volume cheio
+- Nova opção "Suavização ao trocar de música, avançar, retroceder,
+  pausar e parar": um tempo só, de 100 a 1500 ms ou desligada (padrão
+  500), para a troca, as setas, Ctrl+T, barra de progresso, X e Home,
+  pausar e continuar, e o V, que agora para com o som sumindo
+- Shift+B e Shift+Z avançam e voltam 10 faixas, para teclados sem a
+  parte numérica
+- Ctrl+Shift+B e Ctrl+Shift+Z vão para a próxima pasta e para a pasta
+  anterior da lista, falando o nome da pasta
+
 ## 3.0.0
 
 - Novo: Ajuda, Colabore com o Winple Player, que abre a página de

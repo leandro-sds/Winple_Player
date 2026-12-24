@@ -34,7 +34,11 @@ de tela.
 - **Pastas favoritas** — guarda o caminho, não a lista: músicas novas
   aparecem sozinhas
 - **Cruzamento entre faixas (crossfade)** — uma faixa vai sumindo
-  enquanto a próxima entra, inclusive na troca entre rádios
+  enquanto a próxima entra, inclusive na troca entre rádios, numa curva
+  que mantém o som cheio durante todo o cruzamento
+- **Suavização ajustável** — um só tempo de fade, de 100 a 1500
+  milissegundos ou desligado, para trocar de música, avançar,
+  retroceder, pausar e parar
 - **Equalizador, efeitos e normalizador** — graves, médios, agudos,
   eco, reverberação, compressor, coro, flanger, e um normalizador de
   volume com 5 intensidades
@@ -88,6 +92,8 @@ Este é o ponto central do projeto, não um detalhe:
 | **X** | Tocar / voltar ao início do arquivo |
 | **C** ou **Espaço** | Pausar / continuar |
 | **B** / **Z** | Próxima / anterior |
+| **Shift+B** / **Shift+Z** | Avança / volta 10 faixas (também no Numpad 3 e 1) |
+| **Ctrl+Shift+B** / **Ctrl+Shift+Z** | Próxima / anterior pasta da lista |
 | **Setas** | Volume (cima/baixo), avançar/retroceder (lados) |
 | **L** | Abrir arquivos |
 | **Shift+L** | Abrir pasta |

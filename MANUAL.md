@@ -1,6 +1,6 @@
 # Winple Player — Manual do usuário
 
-**Versão 3.0.0**
+**Versão 3.0.1**
 
 Um player de áudio e vídeo feito para ser usado inteiro pelo teclado,
 com foco em acessibilidade. Toca suas músicas, vídeos, rádios da
@@ -19,7 +19,7 @@ tela anuncia no Alt+Tab) e na barra de status, embaixo.
 Ao abrir algo novo — um álbum, uma pasta, uma rádio escolhida na
 lista de favoritas ou pela URL, um episódio, algo mandado pelo
 DOSVOX —, o título muda na hora e é anunciado uma vez. Ao andar pelo
-que já está tocando (B, Z, Numpad 1 e 3, Ctrl+Z, Ctrl+B), seja num
+que já está tocando (B, Z, Shift+B, Shift+Z, Numpad 1 e 3, Ctrl+Z, Ctrl+B, Ctrl+Shift+B, Ctrl+Shift+Z), seja num
 álbum ou nas rádios favoritas, a troca é silenciosa. Já com você na janela do programa, o
 leitor de tela **não é interrompido** a cada troca automática de
 música ou a cada música nova de uma rádio — mas o **NVDA+T** sempre lê o que está tocando agora, e o
@@ -62,8 +62,10 @@ que você está usando.
 | **Ctrl+V** | Para quando a faixa atual terminar |
 | **B** | Próxima faixa (ou próxima rádio favorita, ou próximo episódio) |
 | **Z** | Faixa anterior (ou rádio favorita anterior, ou episódio anterior) |
-| **Numpad 3** | Avança 10 faixas de uma vez |
-| **Numpad 1** | Volta 10 faixas de uma vez |
+| **Shift+B** ou **Numpad 3** | Avança 10 faixas de uma vez |
+| **Shift+Z** ou **Numpad 1** | Volta 10 faixas de uma vez |
+| **Ctrl+Shift+B** | Próxima pasta da lista: vai para a primeira faixa dela e fala o nome da pasta |
+| **Ctrl+Shift+Z** | Pasta anterior da lista: vai para a primeira faixa dela e fala o nome da pasta |
 | **Ctrl+Z** | Vai para a primeira faixa da lista (ou primeira rádio favorita) |
 | **Ctrl+B** | Vai para a última faixa da lista (ou última rádio favorita) |
 | **Seta para cima** | Aumenta o volume |
@@ -224,7 +226,7 @@ navegar pela lista de músicas:
 | Tecla | Nas rádios favoritas |
 |---|---|
 | **B** / **Z** | Próxima / rádio anterior |
-| **Numpad 3** / **Numpad 1** | Avança / volta 10 rádios |
+| **Shift+B** ou **Numpad 3** / **Shift+Z** ou **Numpad 1** | Avança / volta 10 rádios |
 | **Ctrl+Z** | Primeira rádio favorita |
 | **Ctrl+B** | Última rádio favorita |
 
@@ -852,14 +854,31 @@ No menu **Arquivo → Preferências** (ou **Ctrl+P**), você pode ajustar:
   aquele silêncio entre elas. Funciona ao avançar/retroceder
   manualmente (B, Z, Numpad 1/3, Ctrl+Z, Ctrl+B), na troca natural no
   fim da faixa, e também na troca entre rádios favoritas. Episódios de
-  podcast não usam cruzamento.
+  podcast não usam cruzamento. O volume das duas faixas segue uma curva
+  que mantém o som cheio durante todo o cruzamento, sem afundar no meio.
+  Com o cruzamento desligado, ao trocar de música com B, Z e afins, a
+  troca é rápida: a anterior some no tempo da suavização (abaixo) e a
+  nova já entra no volume cheio.
+- **Suavização ao trocar de música, avançar, retroceder, pausar e
+  parar** — um tempo só, de 100 a 1500 milissegundos, ou desligada
+  (padrão: 500). Vale para a música que sai na troca com B, Z e afins
+  (com o cruzamento desligado), para o som que volta subindo depois das
+  setas, do Ctrl+T, da barra de progresso e do X e do Home (voltar ao
+  começo da música), para pausar e continuar (o
+  som abaixa antes de pausar e sobe ao continuar; apertar de novo no
+  meio do fade desiste da pausa) e para o V, que para com o som sumindo.
+  Desligada, tudo isso acontece na hora, sem fade. O Shift+V continua
+  parando com um fade mais longo. Nos vídeos, pausar e avançar continuam
+  sem fade, para o som andar junto com a imagem.
 - **Número antes do nome da música, no título** — o número da faixa
   gravado no arquivo (padrão), a posição da música na lista de
   reprodução ou nenhum número.
 - **Entrada suave no começo de cada música e episódio** — ligada por
   padrão: cada faixa começa baixinho e sobe até o seu volume em 1,5
   segundo. Desligada, a faixa começa direto no volume
-  escolhido. Não muda os outros fades (setas, Shift+V, cruzamento).
+  escolhido. Não muda os outros fades (suavização, Shift+V, cruzamento).
+  Na troca com B, Z e afins com o cruzamento desligado, a nova música
+  sempre entra no volume cheio.
 - **Esc também fecha o programa** — desligado por padrão.
 - **Permitir aumentar o volume acima de 100%** — desligado por
   padrão; acima de 100% o som pode distorcer, dependendo da faixa.
