@@ -5,6 +5,21 @@
 > nome próprio, que não depende mais das iniciais do autor. É o mesmo
 > programa, recomeçando a numeração de versões do zero sob o novo nome.
 
+## 3.0.2
+
+- A suavização vale também para o X, o C e o Espaço quando começam a
+  tocar com tudo parado, e para o X e o Home ao voltar ao começo da
+  música
+- Novos tempos de suavização: 300, 550, 1000, 1500 e 2000 ms, ou
+  desligada; padrão 550
+- Fades curtos mais naturais: o volume anda por igual em decibéis,
+  como no Winamp clássico
+- Pular de pasta (Ctrl+Shift+B / Ctrl+Shift+Z) passa por todas as
+  pastas, na ordem, em vez de ir direto para a última ou a primeira;
+  com pastas dentro de pastas, fala o caminho (ex.: "1990, Rock")
+- Ligar e desligar um plugin com a música tocando não muda mais o som
+  em degraus: vale na hora, com uma subida suave de um segundo
+
 ## 3.0.1
 
 - Crossfade mais cheio: o volume das duas músicas segue uma curva que

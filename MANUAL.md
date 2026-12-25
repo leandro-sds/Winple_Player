@@ -1,6 +1,6 @@
 # Winple Player — Manual do usuário
 
-**Versão 3.0.1**
+**Versão 3.0.2**
 
 Um player de áudio e vídeo feito para ser usado inteiro pelo teclado,
 com foco em acessibilidade. Toca suas músicas, vídeos, rádios da
@@ -64,7 +64,7 @@ que você está usando.
 | **Z** | Faixa anterior (ou rádio favorita anterior, ou episódio anterior) |
 | **Shift+B** ou **Numpad 3** | Avança 10 faixas de uma vez |
 | **Shift+Z** ou **Numpad 1** | Volta 10 faixas de uma vez |
-| **Ctrl+Shift+B** | Próxima pasta da lista: vai para a primeira faixa dela e fala o nome da pasta |
+| **Ctrl+Shift+B** | Próxima pasta da lista: vai para a primeira faixa dela e fala o nome da pasta (com pastas dentro de pastas, fala o caminho, por exemplo "1990, Rock") |
 | **Ctrl+Shift+Z** | Pasta anterior da lista: vai para a primeira faixa dela e fala o nome da pasta |
 | **Ctrl+Z** | Vai para a primeira faixa da lista (ou primeira rádio favorita) |
 | **Ctrl+B** | Vai para a última faixa da lista (ou última rádio favorita) |
@@ -860,13 +860,14 @@ No menu **Arquivo → Preferências** (ou **Ctrl+P**), você pode ajustar:
   troca é rápida: a anterior some no tempo da suavização (abaixo) e a
   nova já entra no volume cheio.
 - **Suavização ao trocar de música, avançar, retroceder, pausar e
-  parar** — um tempo só, de 100 a 1500 milissegundos, ou desligada
-  (padrão: 500). Vale para a música que sai na troca com B, Z e afins
+  parar** — um tempo só, de 300 a 2000 milissegundos, ou desligada
+  (padrão: 550). Vale para a música que sai na troca com B, Z e afins
   (com o cruzamento desligado), para o som que volta subindo depois das
   setas, do Ctrl+T, da barra de progresso e do X e do Home (voltar ao
   começo da música), para pausar e continuar (o
   som abaixa antes de pausar e sobe ao continuar; apertar de novo no
-  meio do fade desiste da pausa) e para o V, que para com o som sumindo.
+  meio do fade desiste da pausa), para o V, que para com o som sumindo,
+  e para o X, o C e o Espaço quando começam a tocar com tudo parado.
   Desligada, tudo isso acontece na hora, sem fade. O Shift+V continua
   parando com um fade mais longo. Nos vídeos, pausar e avançar continuam
   sem fade, para o som andar junto com a imagem.

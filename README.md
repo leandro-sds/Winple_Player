@@ -36,7 +36,7 @@ de tela.
 - **Cruzamento entre faixas (crossfade)** — uma faixa vai sumindo
   enquanto a próxima entra, inclusive na troca entre rádios, numa curva
   que mantém o som cheio durante todo o cruzamento
-- **Suavização ajustável** — um só tempo de fade, de 100 a 1500
+- **Suavização ajustável** — um só tempo de fade, de 300 a 2000
   milissegundos ou desligado, para trocar de música, avançar,
   retroceder, pausar e parar
 - **Equalizador, efeitos e normalizador** — graves, médios, agudos,
